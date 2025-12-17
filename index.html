@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jomarey P. Villaflor - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="sticky-nav">
+        <div class="logo">
+            <i class="fas fa-home"></i> Portfolio
+        </div>
+        <nav>
+            <ul id="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="section-padding">
+            <div class="home-container">
+                <div class="intro-text">
+                    <span class="greeting">Hello, I'm</span>
+                    <h1>Jomarey P. Villaflor</h1>
+                    <p class="tagline">A Creative Web Developer & UI Designer</p>
+                    <div class="divider"></div>
+                    <p class="bio-short">I build responsive websites and interactive web applications using modern technologies.</p>
+                    <a href="#contact" class="btn-primary">Get in Touch</a>
+                </div>
+                <div class="profile-wrapper">
+                    <div class="picture-circle">
+                        <img src="villaflor.jfif" alt="Jomarey P. Villaflor">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section-padding bg-light">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-grid">
+                <div class="about-card skills">
+                    <h3><i class="fas fa-code"></i> Skills</h3>
+                    <ul class="styled-list">
+                        <li><span>HTML5 & CSS3</span> <div class="bar"><div class="fill" style="width:90%"></div></div></li>
+                        <li><span>JavaScript (ES6+)</span> <div class="bar"><div class="fill" style="width:80%"></div></div></li>
+                        <li><span>React.js</span> <div class="bar"><div class="fill" style="width:70%"></div></div></li>
+                        <li><span>Node.js</span> <div class="bar"><div class="fill" style="width:60%"></div></div></li>
+                    </ul>
+                </div>
+                <div class="about-card resume">
+                    <h3><i class="fas fa-file-alt"></i> Resume</h3>
+                    <p>I have over 3 years of experience in web development working with international clients.</p>
+                    <p class="highlight-text">Available for freelance work.</p>
+                    <button id="downloadResume" class="btn-secondary">Download CV</button>
+                </div>
+                <div class="about-card qualifications">
+                    <h3><i class="fas fa-graduation-cap"></i> Qualifications</h3>
+                    <ul class="timeline-list">
+                        <li>
+                            <strong>B.S. Computer Science</strong>
+                            <span class="date">2022 - Present </span>
+                            <span class="uni">North Eastern Mindanao State University</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section-padding">
+            <h2 class="section-title">My Projects</h2>
+            <div class="projects-grid">
+                
+                <div class="project-card">
+                    <div class="project-img-wrapper mobile-mode">
+                        <img src="mealmate.jfif" alt="MealMate">
+                    </div>
+                    <div class="card-info">
+                        <div class="card-header">
+                            <h3>MealMate</h3>
+                            <span class="type-badge mobile"><i class="fas fa-mobile-alt"></i> Mobile</span>
+                        </div>
+                        <p>A smart meal planning and recipe finder app with weekly planner, ingredient-based search, and shopping list generation.</p>
+                        <div class="tags">
+                            <span>Kotlin</span><span>Android Studio</span><span>SQLite</span>
+                        </div>
+                        <button class="link-text view-btn" data-id="1">View Details &rarr;</button>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-img-wrapper web-mode">
+                        <img src="wastewise.JPG" alt="WasteWise">
+                    </div>
+                    <div class="card-info">
+                        <div class="card-header">
+                            <h3>WasteWise</h3>
+                            <span class="type-badge web"><i class="fas fa-laptop-code"></i> Web App</span>
+                        </div>
+                        <p>A sustainability-focused waste management system with item scanning, gamification, and educational content.</p>
+                        <div class="tags">
+                            <span>React</span><span>MySQL</span><span>Node.js</span>
+                        </div>
+                        <button class="link-text view-btn" data-id="2">View Details &rarr;</button>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-img-wrapper mobile-mode">
+                        <img src="wordweave.jfif" alt="WordWeave">
+                    </div>
+                    <div class="card-info">
+                        <div class="card-header">
+                            <h3>WordWeave</h3>
+                            <span class="type-badge mobile"><i class="fas fa-mobile-alt"></i> Mobile</span>
+                        </div>
+                        <p>A word puzzle game with CS-related questions, level progression, and a timer system.</p>
+                        <div class="tags">
+                            <span>Kotlin</span><span>Android Studio</span>
+                        </div>
+                        <button class="link-text view-btn" data-id="3">View Details &rarr;</button>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-img-wrapper mobile-mode">
+                        <img src="cashflow1.jfif" alt="CashFlow">
+                    </div>
+                    <div class="card-info">
+                        <div class="card-header">
+                            <h3>CashFlow System</h3>
+                            <span class="type-badge mobile"><i class="fas fa-mobile-alt"></i> Mobile</span>
+                        </div>
+                        <p>A Flutter-based office cash flow and attendance monitoring app with role-based access control.</p>
+                        <div class="tags">
+                            <span>Flutter</span><span>Supabase</span>
+                        </div>
+                        <button class="link-text view-btn" data-id="4">View Details &rarr;</button>
+                    </div>
+                </div>
+<div class="project-card">
+    <div class="project-img-wrapper mobile-mode">
+        <img src="butterflyfish.jfif" alt="Simple Butterflyfish Detector">
+    </div>
+    <div class="card-info">
+        <div class="card-header">
+            <h3>Simple Butterflyfish Detector</h3>
+            <span class="type-badge mobile">
+                <i class="fas fa-mobile-alt"></i> Mobile
+            </span>
+        </div>
+        <p>An AI-powered mobile app that detects and classifies butterflyfish species using a TensorFlow Lite model.</p>
+        <div class="tags">
+            <span>Kotlin</span>
+            <span>TensorFlow Lite</span>
+            <span>Android Studio</span>
+        </div>
+        <button class="link-text view-btn" data-id="5">View Details &rarr;</button>
+    </div>
+</div>
+
+<div class="project-card">
+    <div class="project-img-wrapper web-mode">
+        <img src="liangabirth.JPG" alt="Lianga Birthing Clinic System">
+    </div>
+    <div class="card-info">
+        <div class="card-header">
+            <h3>Lianga Birthing Clinic System</h3>
+            <span class="type-badge web">
+                <i class="fas fa-laptop-code"></i> Web App
+            </span>
+        </div>
+        <p>A clinic management system for Lianga Birthing Clinic to manage patient records, appointments, and reports.</p>
+        <div class="tags">
+            <span>PHP</span>
+            <span>MySQL</span>
+            <span>Bootstrap</span>
+        </div>
+        <button class="link-text view-btn" data-id="6">View Details &rarr;</button>
+    </div>
+</div>
+
+            </div>
+        </section>
+
+        <section id="contact" class="section-padding bg-light">
+            <h2 class="section-title">Contact Me</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Let's Talk</h3>
+                    <p>Have a project in mind? Send me a message.</p>
+                    <div class="info-item"><i class="fas fa-envelope"></i><span>jomareyvillaflor6@gmail.com</span></div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group"><input type="text" id="name" placeholder="Your Name" required></div>
+                    <div class="form-group"><input type="email" id="email" placeholder="Your Email" required></div>
+                    <div class="form-group"><textarea id="message" rows="5" placeholder="Your Message" required></textarea></div>
+                    <button type="submit" class="btn-primary">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <div id="projectModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-header">
+                <h2 id="modalTitle">Project Title</h2>
+                <span id="modalType" class="type-badge-modal">Mobile</span>
+            </div>
+            <img id="modalImg" src="" alt="Project Image" class="modal-img">
+            <div class="modal-body">
+                <p id="modalDesc">Long description goes here...</p>
+                <h4>Key Features</h4>
+                <ul id="modalFeatures"></ul>
+                <h4>Tech Stack</h4>
+                <div id="modalTech" class="tags"></div>
+            </div>
+        </div>
+    </div>
+
+    <footer><p>&copy; 2025 Jomarey P. Villaflor Portfolio.</p></footer>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,222 @@
+/* --- RESET & BASICS --- */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+html { scroll-behavior: smooth; }
+body { background-color: #ffffff; color: #333; line-height: 1.6; }
+ul { list-style: none; }
+a { text-decoration: none; color: inherit; }
+
+/* --- REUSABLE CLASSES --- */
+.section-padding { padding: 80px 20px; }
+.bg-light { background-color: #f9f9f9; }
+.section-title { text-align: center; font-size: 2.5rem; margin-bottom: 50px; position: relative; display: inline-block; left: 50%; transform: translateX(-50%); }
+.section-title::after { content: ''; display: block; width: 60px; height: 4px; background: #333; margin: 10px auto 0; }
+.btn-primary { display: inline-block; padding: 10px 25px; background: #333; color: #fff; border-radius: 5px; transition: 0.3s; border: none; cursor: pointer; }
+.btn-primary:hover { background: #555; }
+.btn-secondary { padding: 8px 20px; background: transparent; border: 2px solid #333; color: #333; border-radius: 5px; cursor: pointer; transition: 0.3s; }
+.btn-secondary:hover { background: #333; color: #fff; }
+
+/* --- NAVIGATION --- */
+header { display: flex; justify-content: space-between; align-items: center; padding: 20px 50px; background: #fff; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
+.logo { font-size: 1.5rem; font-weight: bold; }
+nav ul { display: flex; gap: 30px; }
+nav a { font-weight: 500; transition: color 0.3s; }
+nav a:hover, nav a.active { color: #007bff; }
+.burger { display: none; cursor: pointer; }
+.burger div { width: 25px; height: 3px; background-color: #333; margin: 5px; }
+
+/* --- HOME & ABOUT --- */
+.home-container { display: flex; justify-content: space-between; align-items: center; max-width: 1100px; margin: 0 auto; padding-top: 40px; }
+.intro-text h1 { font-size: 3.5rem; margin: 10px 0; }
+.tagline { font-size: 1.2rem; color: #666; }
+.divider { width: 80px; height: 5px; background: #333; margin: 20px 0; }
+.bio-short { margin-bottom: 30px; max-width: 500px; }
+.profile-wrapper { position: relative; }
+.picture-circle { width: 300px; height: 300px; border-radius: 50%; overflow: hidden; border: 5px solid #333; box-shadow: 10px 10px 0px rgba(0,0,0,0.1); }
+.picture-circle img { width: 100%; height: 100%; object-fit: cover; }
+
+.about-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 40px; max-width: 1100px; margin: 0 auto; }
+.about-card h3 { margin-bottom: 20px; border-bottom: 2px solid #ddd; padding-bottom: 10px; }
+.styled-list li { margin-bottom: 15px; }
+.styled-list span { display: block; margin-bottom: 5px; font-weight: bold; }
+.bar { width: 100%; height: 8px; background: #ddd; border-radius: 4px; overflow: hidden; }
+.fill { height: 100%; background: #333; }
+.highlight-text { color: #666; font-style: italic; margin-bottom: 15px; }
+.timeline-list li { margin-bottom: 15px; border-left: 3px solid #333; padding-left: 10px; }
+.timeline-list strong { display: block; }
+.date { font-size: 0.9rem; color: #666; }
+
+/* --- PROJECTS SECTION (UPDATED) --- */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); /* Slightly wider min-width */
+    gap: 30px;
+    max-width: 1100px;
+    margin: 0 auto;
+    align-items: start;
+}
+
+.project-card {
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 12px;
+    padding: 15px; /* Added padding inside card */
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+    display: flex;
+    flex-direction: column;
+}
+.project-card:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+
+/* --- NEW IMAGE STYLES --- */
+.project-img-wrapper {
+    width: 100%;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 15px;
+    position: relative;
+    border: 1px solid #eee;
+}
+
+/* Mobile Mode: 3:4 Aspect Ratio (Portrait) */
+.project-img-wrapper.mobile-mode {
+    aspect-ratio: 3 / 4;
+    /* Gradient background for Mobile */
+    background: radial-gradient(circle at center, #e0f7fa 0%, #cfd8dc 100%); 
+}
+
+/* Web Mode: 16:9 Aspect Ratio (Landscape) */
+.project-img-wrapper.web-mode {
+    aspect-ratio: 16 / 9;
+    background-color: #f0f0f0;
+}
+
+.project-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain; /* Ensures the whole image fits */
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.project-card:hover .project-img-wrapper img {
+    transform: scale(1.05);
+}
+
+/* --- CARD CONTENT --- */
+.card-info { flex-grow: 1; display: flex; flex-direction: column; }
+.card-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+.card-header h3 { margin-bottom: 0; font-size: 1.25rem; }
+
+/* Badges */
+.type-badge { font-size: 0.75rem; padding: 4px 8px; border-radius: 12px; font-weight: 600; text-transform: uppercase; display: inline-flex; align-items: center; gap: 5px; }
+.type-badge.mobile { background-color: #e0f2f1; color: #00796b; }
+.type-badge.web { background-color: #e3f2fd; color: #1565c0; }
+
+.card-info p { margin-bottom: 15px; flex-grow: 1; color: #555; font-size: 0.95rem;}
+.tags { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 15px; }
+.tags span { background: #f0f0f0; padding: 3px 10px; font-size: 0.8rem; border-radius: 20px; white-space: nowrap; color: #555; }
+.link-text { color: #007bff; font-weight: bold; display: block; margin-top: auto; align-self: flex-start; }
+
+/* --- CONTACT --- */
+.contact-container { display: flex; flex-wrap: wrap; gap: 50px; max-width: 900px; margin: 0 auto; }
+.contact-info, .contact-form { flex: 1; min-width: 300px; }
+.info-item { display: flex; align-items: center; gap: 15px; margin: 20px 0; font-size: 1.1rem; }
+.social-links a { font-size: 1.5rem; margin-right: 15px; color: #333; transition: 0.3s; }
+.form-group { margin-bottom: 20px; }
+.form-group input, .form-group textarea { width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px; background: transparent; }
+footer { text-align: center; padding: 20px; background: #333; color: #fff; margin-top: 50px; }
+
+/* --- MODAL --- */
+.modal { display: none; position: fixed; z-index: 1000; left: 0; top: 0; width: 100%; height: 100%; overflow: auto; background-color: rgba(0, 0, 0, 0.8); backdrop-filter: blur(5px); }
+.modal-content { background-color: #fefefe; margin: 5% auto; padding: 0; border-radius: 10px; width: 90%; max-width: 700px; position: relative; animation: modalFadeIn 0.3s; overflow: hidden; }
+@keyframes modalFadeIn { from {transform: translateY(-50px); opacity: 0;} to {transform: translateY(0); opacity: 1;} }
+.close-modal { color: #aaa; float: right; font-size: 28px; font-weight: bold; position: absolute; right: 20px; top: 15px; cursor: pointer; z-index: 10; }
+.close-modal:hover { color: #333; }
+.modal-header { padding: 20px 30px; border-bottom: 1px solid #eee; display: flex; align-items: center; gap: 15px; background-color: #fff; }
+.type-badge-modal { background-color: #333; color: #fff; padding: 4px 10px; font-size: 0.8rem; border-radius: 12px; text-transform: uppercase; font-weight: 600; }
+.modal-img { width: 100%; height: 350px; object-fit: contain; background-color: #f0f0f0; } /* Contain here too */
+.modal-body { padding: 30px; }
+.modal-body h4 { margin-top: 25px; margin-bottom: 15px; border-bottom: 2px solid #f4f4f4; padding-bottom: 5px; color: #333; }
+.modal-body ul { list-style: disc; padding-left: 20px; margin-bottom: 20px; color: #555; }
+.view-btn { background: none; border: none; color: #007bff; font-weight: bold; cursor: pointer; font-size: 1rem; padding: 0; transition: color 0.3s; }
+.view-btn:hover { text-decoration: underline; }
+
+/* Mobile CSS */
+@media screen and (max-width: 768px) {
+    header { padding: 20px; }
+    .burger { display: block; }
+    nav ul { position: absolute; right: 0; top: 70px; background-color: #fff; flex-direction: column; width: 100%; text-align: center; padding: 20px 0; transform: translateX(100%); transition: transform 0.3s ease-in; box-shadow: 0 5px 10px rgba(0,0,0,0.1); }
+    nav ul.nav-active { transform: translateX(0%); }
+    .home-container { flex-direction: column-reverse; text-align: center; }
+    .intro-text { margin-top: 30px; }
+    .modal-content { width: 95%; margin: 10% auto; }
+    .modal-img { height: 250px; }
+}
+/* --- PRINT / PDF STYLES --- */
+@media print {
+    /* 1. Hide things we don't need on a paper resume */
+    header, 
+    .burger, 
+    #contact, 
+    footer, 
+    .view-btn, 
+    #downloadResume, 
+    .modal {
+        display: none !important;
+    }
+
+    /* 2. Reset colors for printing */
+    body {
+        background-color: white !important;
+        color: black !important;
+    }
+
+    /* 3. Adjust spacing so it fits on paper */
+    .section-padding {
+        padding: 20px 0 !important;
+    }
+
+    .home-container {
+        display: block !important;
+        text-align: left !important;
+    }
+
+    .intro-text h1 {
+        font-size: 2.5rem !important;
+        color: black !important;
+    }
+
+    .profile-wrapper {
+        display: none; /* Hide big profile pic to save space, or keep it if you want */
+    }
+
+    /* 4. Make Project Cards look like list items */
+    .projects-grid {
+        display: block !important;
+    }
+
+    .project-card {
+        page-break-inside: avoid; /* Don't cut a project in half between pages */
+        border: 1px solid #ccc !important;
+        box-shadow: none !important;
+        margin-bottom: 20px;
+        flex-direction: row !important; /* Image on left, text on right */
+    }
+
+    .project-img-wrapper {
+        width: 150px !important;
+        height: auto !important;
+        margin-right: 20px;
+        background: none !important;
+    }
+    
+    .project-img-wrapper img {
+        object-fit: contain !important;
+    }
+
+    /* 5. Clean up links */
+    a {
+        text-decoration: none !important;
+        color: black !important;
+    }
+}
